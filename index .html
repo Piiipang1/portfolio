@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al-raafi C. Indanan | Information Technology Student and Web Developer</title>
+<meta name="description" content="Portfolio of Al-raafi C. Indanan, a fourth-year Information Technology student at Mindanao State University who builds web applications with React.js, Node.js, and MySQL.">
+<style>
+  :root {
+    --bg: #f6f8fa;
+    --ink: #13212c;
+    --muted: #4d5d6b;
+    --line: #cfd8e0;
+    --accent: #0b5d8f;
+    --accent-ink: #ffffff;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1820;
+      --ink: #e8eef3;
+      --muted: #a5b4c1;
+      --line: #2a3a47;
+      --accent: #6cc0f0;
+      --accent-ink: #0f1820;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    text-align: left;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+  header.top { border-bottom: 1px solid var(--line); }
+  nav { display: flex; flex-wrap: wrap; gap: 1.25rem; padding: 1rem 0; font-size: 0.95rem; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover { color: var(--accent); text-decoration: underline; }
+  .hero { padding: 4rem 0 3rem; }
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(2.4rem, 7vw, 3.75rem);
+    line-height: 1.08;
+    margin: 0 0 1rem;
+    letter-spacing: -0.01em;
+  }
+  .lead { font-size: 1.25rem; color: var(--muted); max-width: 36rem; margin: 0 0 1.75rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn {
+    display: inline-block; padding: 0.65rem 1.1rem; border-radius: 6px;
+    border: 1px solid var(--accent); text-decoration: none; font-weight: 600; font-size: 1rem;
+  }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); }
+  .btn.ghost { color: var(--accent); }
+  section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
+  h2 { font-family: var(--serif); font-size: 1.75rem; margin: 0 0 1.25rem; }
+  h3 { font-size: 1.2rem; margin: 0 0 0.15rem; }
+  .project { padding: 0 0 2rem 1.1rem; margin-bottom: 2rem; border-left: 3px solid var(--accent); }
+  .project:last-child { margin-bottom: 0; padding-bottom: 0; }
+  .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 0.75rem; }
+  .project p { margin: 0 0 0.75rem; max-width: 40rem; }
+  .project img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; margin: 0.75rem 0 1rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 1.25rem; font-weight: 600; }
+  ul.plain { padding-left: 1.2rem; margin: 0; }
+  ul.plain li { margin-bottom: 0.4rem; }
+  dl.skills { margin: 0; display: grid; grid-template-columns: 11rem 1fr; gap: 0.6rem 1rem; }
+  dl.skills dt { font-weight: 600; }
+  dl.skills dd { margin: 0; color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; color: var(--muted); font-size: 0.95rem; }
+  @media (max-width: 36rem) {
+    dl.skills { grid-template-columns: 1fr; gap: 0.1rem; }
+    dl.skills dd { margin-bottom: 0.75rem; }
+    .hero { padding-top: 2.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="hero">
+      <h1>Al-raafi C. Indanan</h1>
+      <p class="lead">Fourth-year Information Technology student at Mindanao State University. I build web applications with React.js, Node.js, and MySQL, and I am looking for an On-the-Job Training placement in software development.</p>
+      <div class="actions">
+        <a class="btn primary" href="Indanan_Resume.pdf">Download resume</a>
+        <a class="btn ghost" href="https://github.com/Piiipang1">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/al-raafi-indanan-bbb468454">LinkedIn</a>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <h3>Patient Referral and Admission System for Salaam Hospital</h3>
+        <p class="meta">College capstone, September 18, 2025 to August 12, 2026. Team of 3. React.js, Node.js, MySQL.</p>
+        <p>A responsive web system that manages patient registration, referrals, and admissions for four user roles, with role-based access control. Thirty-five respondents evaluated it and gave it a System Usability Scale score of 75.18 out of 100, above the benchmark of 68. The frontend runs on Vercel, the backend on Render, and the MySQL database on Aiven.</p>
+        <!-- Add your screenshot to the images folder. Use sample data only, never real patient information. -->
+        <img src="images/salaam.png" alt="Screenshot of the Salaam Hospital referral and admission system dashboard" onerror="this.remove()">
+        <div class="links">
+          <a href="#">Live demo</a>
+          <a href="https://github.com/Piiipang1/salaam-hospital-referral-admission-system">Source code</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>Self-Driving Robot Car</h3>
+        <p class="meta">Team of 5. ESP32-CAM, C++.</p>
+        <p>A self-driving robot car built around an ESP32-CAM camera module and programmed in C++. I worked on [WRITE YOUR PART HERE, for example the wiring, the C++ code, or the testing].</p>
+        <img src="images/robot-car.jpg" alt="Photo of the self-driving robot car" onerror="this.remove()">
+        <div class="links">
+          <a href="#">Demo video</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>Attendance Monitoring System for Mindanao State University, Marawi Senior High School</h3>
+        <p class="meta">Senior high school capstone, October 2022 to May 2023. Team of 3. Java, MySQL.</p>
+        <p>A desktop attendance system that uses Quick Response codes to log each student's time-in and time-out and exports the attendance records to Excel.</p>
+        <img src="images/attendance.png" alt="Screenshot of the attendance monitoring system" onerror="this.remove()">
+        <div class="links">
+          <a href="https://github.com/Piiipang1/msu-mshs-attendance-monitoring-system">Source code</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <h3>AkanPay Application Programming Interface</h3>
+        <p class="meta">Collaborative project with Mindanao State University students. Backend development.</p>
+        <p>Contributed to the backend of a payment platform in a shared GitHub repository, working with fellow student developers.</p>
+        <div class="links">
+          <a href="https://github.com/MSU-Students/akanpay-api">Source code</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt>
+        <dd>Java, Python, C++, JavaScript, Structured Query Language, Hypertext Markup Language, Cascading Style Sheets</dd>
+        <dt>Frameworks</dt>
+        <dd>React.js, Node.js</dd>
+        <dt>Databases</dt>
+        <dd>MySQL, Firebase Firestore</dd>
+        <dt>Tools and platforms</dt>
+        <dd>Git, GitHub, Visual Studio Code, XAMPP, Canva, Figma, Firebase, Vercel, Render, Aiven</dd>
+      </dl>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <ul class="plain">
+        <li>Amazon Web Services Cloud Practitioner Essentials, December 7, 2026</li>
+        <li>Supervised Learning with scikit-learn, DataCamp, May 17, 2026</li>
+        <li>Multi-Agent Systems with LangGraph, DataCamp, April 4, 2026</li>
+        <li>Building Artificial Intelligence Agents with Google Agent Development Kit, DataCamp, April 4, 2026</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I am available for On-the-Job Training. The fastest way to reach me is by email.</p>
+      <ul class="plain">
+        <li>Email: <a href="mailto:Indanan.as172@s.msumain.edu.ph">Indanan.as172@s.msumain.edu.ph</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/al-raafi-indanan-bbb468454">linkedin.com/in/al-raafi-indanan-bbb468454</a></li>
+        <li>GitHub: <a href="https://github.com/Piiipang1">github.com/Piiipang1</a></li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">Al-raafi C. Indanan, Marawi City, Philippines</div>
+</footer>
+
+</body>
+</html>
